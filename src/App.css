@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@source "../node_modules/streamdown/dist/*.js";
+
+@theme {
+  --color-base: #11111b; /* shared background, matches the terminal */
+  --color-raised: #1c1c2b; /* bubbles, input field */
+  --color-line: #2a2a3c; /* dividers, borders */
+  --color-ink: #cdd6f4; /* primary text */
+  --color-faint: #6b6b7e; /* secondary text */
+  --color-accent: #b4befe; /* single accent */
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-base);
+}
+
+.app {
+  display: flex;
+  height: 100%;
+}
+
+.terminal {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 8px;
+  background: var(--color-base);
+}
+
+.xterm,
+.xterm-viewport {
+  height: 100% !important;
+}
+
+.xterm-viewport::-webkit-scrollbar {
+  width: 8px;
+}
+
+.xterm-viewport::-webkit-scrollbar-thumb {
+  background: #313244;
+  border-radius: 4px;
+}
+
+.ai-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ai-scroll::-webkit-scrollbar-thumb {
+  background: #2a2a3c;
+  border-radius: 3px;
+}
